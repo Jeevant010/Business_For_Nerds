@@ -16,3 +16,5 @@ data/runtime/
 
 # Command Code
 .commandcode/
+
+package-lock.json
