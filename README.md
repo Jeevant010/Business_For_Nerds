@@ -40,6 +40,9 @@ npm run bundle:render:16x9   # run local 16:9 Python/FFmpeg render pipeline (if 
 npm run bundle:render:9x16   # run local 9:16 Python/FFmpeg render pipeline (if present in bundle)
 npm run bundle:overnight     # run batch content factory inside PRODUCT_BUNDLE_DIR
 npm run bundle:queue         # inspect policy-screened monthly_manifest.json queue
+npm run bundle:export        # organize screened assets by channel + scheduler CSVs
+npm run bundle:publish       # publish queue batch via direct APIs or webhook relay
+npm run bundle:serve         # start read-only local HTTP server for .mp4/.png assets
 npm run typecheck            # run TypeScript type checks
 ```
 
@@ -98,6 +101,7 @@ This repository is designed so proprietary company data never leaks to GitHub:
 
 ## Docs
 
+- [Publishing Guide](PUBLISHING_GUIDE.md) — Bulk scheduler CSV export, webhook automation, and direct API setup
 - [Architecture](docs/ARCHITECTURE.md)
 - [Roadmap](docs/ROADMAP.md)
 
