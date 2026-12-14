@@ -15,6 +15,9 @@
     "bundle:render:9x16": "tsx src/index.ts bundle:render 9x16",
     "bundle:overnight": "tsx src/index.ts bundle:overnight",
     "bundle:queue": "tsx src/index.ts bundle:queue",
+    "bundle:export": "tsx src/index.ts bundle:export",
+    "bundle:publish": "tsx src/index.ts bundle:publish",
+    "bundle:serve": "tsx src/index.ts bundle:serve",
     "typecheck": "tsc --noEmit",
     "check": "npm run typecheck"
   },
